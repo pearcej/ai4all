@@ -217,9 +217,11 @@
   <section xml:id="sec-reading-the-distribution">
     <title>Reading the Distribution</title>
 
+    <introduction>
     <p>
-        Graphing data is the first and often most important step in data analysis. In this day of computers, researchers all too often see only the results of complex computer analyses without ever taking a close look at the data themselves. This is all the more unfortunate because computers can create many types of graphs quickly and easily. This section covers some effective ways of graphing <term>distributions</term><idx>distributions</idx> (a mathematical function that describes how the possible values of a variable are spread out and how frequently they occur).
+        Graphing data is often the first and most important step in data analysis. Computers can produce complex analyses in seconds, but it is easy to rely on those results without ever looking closely at the data itself. Fortunately, computers can also create graphs quickly and easily. This section covers several effective ways of graphing <term>distributions</term><idx>distributions</idx>, which show the values a variable can take and how often each value occurs.
     </p>
+    </introduction>
 
     <subsection xml:id="subsec-frequency-tables">
     <title>Frequency Tables</title>
@@ -340,13 +342,37 @@
     <subsection xml:id="subsec-histograms">
         <title>Histograms</title>
         <p>
-            A<term>histogram</term><idx>histogram</idx> is a graphical method for displaying the shape of a distribution. Histograms are particularly useful when there are a large number of observations. We begin with an example consisting of the scores of 642 students on a psychology test. The test consists of 197 items, each graded as <q>correct</q> or <q>incorrect.</q> The students' scores ranged from 46 to 167.
+            A <term>histogram</term><idx>histogram</idx> is a graphical method for displaying the shape of a distribution. Histograms are particularly useful when there are a large number of observations. We begin with an example consisting of the scores of 642 students on a psychology test. The test consists of 197 items, each graded as <q>correct</q> or <q>incorrect.</q> The students' scores ranged from 46 to 167.
         </p>
         <p>
             The first step is to create a frequency table. Unfortunately, a simple frequency table would be too big, containing over 100 rows. To simplify the table, the range of scores was broken into intervals, called <term>class intervals</term><idx>class interval</idx>. The first interval is from 39.5 to 49.5, the second from 49.5 to 59.5, etc. Next, the number of scores falling into each interval was counted to obtain the class frequencies.
         </p>
+        <table xml:id="tab-psych-test-frequencies">
+            <title>Number of students in each score range on the psychology test</title>
+            <tabular>
+                <row header="yes" bottom="minor">
+                    <cell>Score Range</cell>
+                    <cell>Number of Students</cell>
+                    <cell>Relative Frequency</cell>
+                </row>
+                <row><cell>39.5–49.5</cell><cell>3</cell><cell>0.005</cell></row>
+                <row><cell>49.5–59.5</cell><cell>10</cell><cell>0.016</cell></row>
+                <row><cell>59.5–69.5</cell><cell>53</cell><cell>0.083</cell></row>
+                <row><cell>69.5–79.5</cell><cell>107</cell><cell>0.167</cell></row>
+                <row><cell>79.5–89.5</cell><cell>147</cell><cell>0.229</cell></row>
+                <row><cell>89.5–99.5</cell><cell>130</cell><cell>0.202</cell></row>
+                <row><cell>99.5–109.5</cell><cell>78</cell><cell>0.121</cell></row>
+                <row><cell>109.5–119.5</cell><cell>59</cell><cell>0.092</cell></row>
+                <row><cell>119.5–129.5</cell><cell>36</cell><cell>0.056</cell></row>
+                <row><cell>129.5–139.5</cell><cell>11</cell><cell>0.017</cell></row>
+                <row><cell>139.5–149.5</cell><cell>6</cell><cell>0.009</cell></row>
+                <row><cell>149.5–159.5</cell><cell>1</cell><cell>0.002</cell></row>
+                <row bottom="minor"><cell>159.5–169.5</cell><cell>1</cell><cell>0.002</cell></row>
+                <row><cell>Total</cell><cell>642</cell><cell>1.00</cell></row>
+            </tabular>
+        </table>
         <p>
-            Next, we put this data into a histogram (<xref ref="fig-42-histogram" />). The class frequencies are represented by bars, where the height of each bar corresponds to its class frequency.
+           <xref ref="tab-psych-test-frequencies" /> shows how many students scored in each range. Next, we put this data into a histogram (<xref ref="fig-42-histogram" />). The class frequencies are represented by bars, where the height of each bar corresponds to its class frequency.
         </p>
 
         <figure xml:id="fig-42-histogram">
