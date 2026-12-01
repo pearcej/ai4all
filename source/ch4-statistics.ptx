@@ -217,9 +217,11 @@
   <section xml:id="sec-reading-the-distribution">
     <title>Reading the Distribution</title>
 
+    <introduction>
     <p>
-        Graphing data is the first and often most important step in data analysis. In this day of computers, researchers all too often see only the results of complex computer analyses without ever taking a close look at the data themselves. This is all the more unfortunate because computers can create many types of graphs quickly and easily. This section covers some effective ways of graphing <term>distributions</term><idx>distributions</idx> (a mathematical function that describes how the possible values of a variable are spread out and how frequently they occur).
+        Graphing data is often the first and most important step in data analysis. Computers can produce complex analyses in seconds, but it is easy to rely on those results without ever looking closely at the data itself. Fortunately, computers can also create graphs quickly and easily. This section covers several effective ways of graphing <term>distributions</term><idx>distributions</idx>, which show the values a variable can take and how often each value occurs.
     </p>
+    </introduction>
 
     <subsection xml:id="subsec-frequency-tables">
     <title>Frequency Tables</title>
