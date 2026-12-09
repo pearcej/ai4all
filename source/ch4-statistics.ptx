@@ -1074,7 +1074,7 @@
         </p>
         <p>
             Once cleaned, datasets are partitioned to support the model lifecycle. The data is divided into <idx>training data</idx><term>training data</term> 
-            used during model optimization, <idx>validation data</idx><term>validation data</term> set aside for <idx>hyperparameter</idx><term>hyperparameter</term> 
+            used during model optimization, <idx>validation data</idx><term>validation data</term> set aside for <idx>hyperparameters</idx><term>hyperparameter</term> 
             tuning and model selection, and <idx>test data</idx><term>test data</term> reserved exclusively for final evaluation. A hyperparameter is
             a setting that developers choose before training begins, such as how complex the model is allowed to be, rather than something the model learns from
             the data itself.
@@ -1253,7 +1253,7 @@
             Once a model has been trained, various postprocessing steps may be needed before its predictions can be used in real-world 
             applications. For example, a model performing <idx>binary classification</idx><term>binary classification</term> sorts each 
             input into one of exactly two categories, such as approve or deny. Many of these models output a raw probability score between 
-            0 and 1 rather than a direct yes-or-no answer. When the system requires a discrete, categorical answer, developers must select 
+            0 and 1 (here, the estimated chance that the applicant repays the loan) rather than a direct yes-or-no answer. When the system requires a discrete, categorical answer, developers must select 
             an appropriate <idx>classification threshold</idx><term>classification threshold</term>, the cutoff value that decides which 
             category a score falls into. For instance, with a threshold of 0.5, a loan application scoring 0.7 would be labeled approve, 
             while one scoring 0.3 would be labeled deny. Raising or lowering the threshold changes how cautious the model's decisions are.
