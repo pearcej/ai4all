@@ -587,7 +587,7 @@
     <title>The Power of Correlation</title>
     <introduction>
     <p>
-      Measures of <term>central tendency</term><idx>central tendency</idx>, <term>variability</term><idx>variability</idx>, and <term>spread</term><idx>spread</idx> summarize a single variable by providing important information about its distribution. Central tendency describes the typical or middle value of the data, such as the mean (average) or the median. 
+      Measures of <term>central tendency</term><idx>central tendency</idx>, <term>variability</term><idx>variability</idx>, and <term>spread</term><idx>spread</idx> summarize a single variable by providing important information about its distribution. Central tendency describes the typical or middle value of the data, such as the mean (average) or the median (the middle value when the data is sorted). 
       Variability and spread both describe how widely the values are scattered around that center: if most values sit close to the average, the spread is small, and if they range widely, the spread is large. Often, more than one variable is collected on each individual. For example, in large health studies of populations, it is common to obtain variables such as age, sex, height, weight, blood pressure, and total cholesterol on each individual. In this section, we consider <idx>bivariate data</idx><term>bivariate data</term>, which consists of two quantitative variables for each individual. Our primary interest is in summarizing such data in a way that preserves the underlying relationship between the two variables.
     </p>
     </introduction>
