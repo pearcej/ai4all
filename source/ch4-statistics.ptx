@@ -585,11 +585,12 @@
 
   <section xml:id="sec-the-power-of-correlation">
     <title>The Power of Correlation</title>
-
+    <introduction>
     <p>
-      Measures of <term>central tendency</term><idx>central tendency</idx>, <term>variability</term><idx>variability</idx>, and <term>spread</term><idx>spread</idx> summarize a single variable by providing important information about its distribution. Often, more than one variable is collected on each individual. For example, in large health studies of populations, it is common to obtain variables such as age, sex, height, weight, blood pressure, and total cholesterol on each individual. In this section, we consider <idx>bivariate data</idx><term>bivariate data</term>, which consists of two quantitative variables for each individual. Our primary interest is in summarizing such data in a way that preserves the underlying relationship between the two variables.
+      Measures of <term>central tendency</term><idx>central tendency</idx>, <term>variability</term><idx>variability</idx>, and <term>spread</term><idx>spread</idx> summarize a single variable by providing important information about its distribution. Central tendency describes the typical or middle value of the data, such as the mean (average) or the median (the middle value when the data is sorted). 
+      Variability and spread both describe how widely the values are scattered around that center: if most values sit close to the average, the spread is small, and if they range widely, the spread is large. Often, more than one variable is collected on each individual. For example, in large health studies of populations, it is common to obtain variables such as age, sex, height, weight, blood pressure, and total cholesterol on each individual. In this section, we consider <idx>bivariate data</idx><term>bivariate data</term>, which consists of two quantitative variables for each individual. Our primary interest is in summarizing such data in a way that preserves the underlying relationship between the two variables.
     </p>
-
+    </introduction>
     <subsection xml:id="subsec-spotting-trends-scatter-plots">
       <title>Spotting Trends with Scatter Plots</title>
       <p>
@@ -629,7 +630,8 @@
       </table>
 
       <p>
-        In a larger dataset consisting of 282 pairs of spousal ages, summarizing each variable separately using histograms or summary statistics (such as the mean and standard deviation) causes critical information to be lost. For this sample, the mean age for husbands is 49 (standard deviation = 11) and for wives is 47 (standard deviation = 11), with both distributions being fairly skewed with a long right tail.
+        In a larger dataset consisting of 282 pairs of spousal ages, summarizing each variable separately using histograms or summary statistics (such as the mean and standard deviation) causes critical information to be lost. The <term>standard deviation</term><idx>standard deviation</idx> is a common measure of spread that tells us roughly how far a typical value falls from the mean: a small standard deviation means most values sit close to the average, while a large one means they are more spread out. For this sample, the mean age for husbands is 49 
+        (standard deviation = 11) and for wives is 47 (standard deviation = 11), with both distributions being fairly skewed with a long right tail.
       </p>
       <p>
         However, not all husbands are older than their wives. This fact is lost when we separate the variables. Even though summary statistics are provided on each variable, the pairing within couples is lost. Based on the means alone, we cannot say what percentage of couples has younger husbands than wives; we have to count across pairs. Only by maintaining the pairing can meaningful answers be found about couples per se, such as finding the average age of husbands with 45-year-old wives or identifying the overall relationship between a husband's age and a wife's age.
@@ -718,7 +720,10 @@
         <ul>
           <li>
             <p>
-              <term>Symbols:</term> The symbol for Pearson's correlation in a population is <m>\rho</m> (rho), and in a sample it is <m>r</m>.
+              <term>Symbols:</term> Statisticians distinguish between a <term>population</term><idx>population</idx>, the entire group we want to learn 
+              about (for example, all married couples in a country), and a <term>sample</term><idx>sample</idx>, the smaller group we actually collect 
+              data from (such as the 282 couples in our dataset). The symbol for Pearson's correlation in a population is <m>\rho</m> (rho), and in a 
+              sample it is <m>r</m>.
             </p>
           </li>
           <li>
